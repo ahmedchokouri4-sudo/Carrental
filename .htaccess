@@ -1,0 +1,8 @@
+# Route requests made against the project root to the public web directory.
+# /carRental/ is redirected to /carRental/public/ (clean base URL for the app);
+# other paths (e.g. /carRental/cars) are rewritten internally to public/.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ %{REQUEST_URI}public/ [L,R=302]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

@@ -1,0 +1,24 @@
+# Environment & secrets
+.env
+
+# Runtime storage (keep directory placeholders)
+storage/logs/*
+!storage/logs/.gitkeep
+storage/cache/*
+!storage/cache/.gitkeep
+storage/mail/*
+!storage/mail/.gitkeep
+
+# Uploaded media (keep placeholders)
+public/uploads/*
+!public/uploads/.htaccess
+!public/uploads/.gitkeep
+!public/uploads/vehicles/
+!public/uploads/vehicles/.gitkeep
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
